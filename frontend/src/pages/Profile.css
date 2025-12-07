@@ -1,0 +1,71 @@
+.profile-page h1 {
+  margin-bottom: 30px;
+}
+
+.profile-section {
+  margin-bottom: 30px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-header h2 {
+  margin: 0;
+}
+
+.profile-info p {
+  margin-bottom: 15px;
+  color: #666;
+}
+
+.profile-info strong {
+  color: #333;
+  margin-right: 10px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #555;
+}
+
+.addresses-list,
+.orders-list {
+  display: grid;
+  gap: 15px;
+}
+
+.address-item,
+.order-item {
+  padding: 15px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+}
+
+.address-item p,
+.order-item p {
+  margin-bottom: 5px;
+  color: #666;
+}
+
+.address-item .badge {
+  background-color: #4CAF50;
+  color: white;
+  padding: 3px 10px;
+  border-radius: 3px;
+  font-size: 12px;
+  margin-left: 10px;
+}
+
+.order-item strong {
+  color: #333;
+}

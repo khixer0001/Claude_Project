@@ -1,0 +1,26 @@
+{
+  "name": "ecommerce-microservices",
+  "version": "1.0.0",
+  "description": "Ecommerce platform with microservices architecture",
+  "private": true,
+  "workspaces": [
+    "services/*",
+    "frontend"
+  ],
+  "scripts": {
+    "install:all": "npm install && npm run install:services && npm run install:frontend",
+    "install:services": "cd services/auth && npm install && cd ../items && npm install && cd ../cart && npm install && cd ../profile && npm install && cd ../chat && npm install && cd ../gateway && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "dev:auth": "cd services/auth && npm run dev",
+    "dev:items": "cd services/items && npm run dev",
+    "dev:cart": "cd services/cart && npm run dev",
+    "dev:profile": "cd services/profile && npm run dev",
+    "dev:chat": "cd services/chat && npm run dev",
+    "dev:gateway": "cd services/gateway && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:all": "concurrently \"npm run dev:auth\" \"npm run dev:items\" \"npm run dev:cart\" \"npm run dev:profile\" \"npm run dev:chat\" \"npm run dev:gateway\" \"npm run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
